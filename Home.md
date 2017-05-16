@@ -4,7 +4,7 @@ Deploying an AWS Instance using Ansible
 (Note: depending on you're Linux instance some dependencies will be required - Install when prompted)
 
 1. Create a free AWS account (https://aws.amazon.com/console/), click sign-in to console at the top left of the page
-2. On you linux machine Generate SSH Keys (this will be used to authenticate to AWS) - ssh-keygen 
+2. On you linux machine Generate SSH Keys (this will be used to authenticate to AWS) - ssh-keygen or generate a Key through Amazon EC2 > Keypair > Create key (Add the created key to ~/.ssh
 3. On you linux machine install ansible - sudo apt-get install ansible
 4. create a directory on your desktop - mkdir <foldername>
 5. Go into that directory - cd <foldername> 
